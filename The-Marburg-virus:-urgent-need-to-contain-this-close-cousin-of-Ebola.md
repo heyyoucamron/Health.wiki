@@ -1,7 +1,5 @@
-The Marburg Virus: Urgent Need to Contain This Close Cousin of Ebola
-This article is presented to you by https://contgpt.com/.
 
-## Introduction##
+## Introduction
 
 The **[Marburg virus](https://trendsinside.com/)**, a highly contagious and often fatal disease, is a close cousin of the Ebola virus. It belongs to the same family, Filoviridae, and shares many similarities in terms of symptoms, transmission, and fatality rates. The recent outbreak of the Marburg virus has raised concerns among global health authorities, emphasizing the urgent need to contain its spread and prevent a potential epidemic. In this article, we explore the characteristics of the Marburg virus and the measures being taken to control its transmission.
 
